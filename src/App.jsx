@@ -1,16 +1,17 @@
-import { useState } from 'react'
-import reactLogo from './assets/react.svg'
-import viteLogo from '/vite.svg'
-import './App.css'
+import React from "react";
+import ProductContainer from "./containers/ProductContainer";
 
 function App() {
-  const [count, setCount] = useState(0)
 
   return (
-    <>
-      <h1>welcome to Gh-pages</h1>
-    </>
-  )
+    <div>
+
+      <h1>Product Store</h1>
+
+      <ProductContainer />
+
+    </div>
+  );
 }
 
-export default App
+export default App;
